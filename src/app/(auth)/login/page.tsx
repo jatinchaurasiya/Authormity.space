@@ -1,9 +1,5 @@
 'use client'
 
-import { useState } from 'react'
-import Image from 'next/image'
-import { supabase } from '@/lib/supabase'
-
 export default function LoginPage() {
     // Removed client-side supabase auth per user instructions. Direct OAuth anchor navigation logic relies on /api/auth/linkedin
 
